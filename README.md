@@ -41,47 +41,20 @@
 - Business Reporting
 - Data Interpretation
 
+### 📂 Projects
 
-### 🚀 Featured Projects
+Here are some of my data analytics projects:
 
-#### 🛡️ [SentinelOps – AI On-Call Engineer](https://github.com/siddheshgawde1206/SentinelOps-AI)
+| Project | Description |
+|---|---|
+| Superstore Sales Dashboard | Sales performance analysis and dashboard visualization |
+| Sales Market Report | Analysis of sales trends and business performance |
+| Flipkart Sales Analysis | E-commerce sales data analysis |
+| Road Accident Analysis | Exploratory analysis of road accident data |
+| Crime in India Analysis | Analysis and visualization of crime datasets |
+| HR Analytics | Workforce data analysis and HR insights |
 
-An AI-assisted incident management and monitoring platform designed to help engineering teams detect application issues, investigate incidents, and recommend remediation.
-
-**Key Features:**
-- System monitoring for CPU, RAM, and disk usage.
-- Application health-check monitoring.
-- Incident detection, tracking, and evidence history.
-- AI-powered Root Cause Analysis (RCA) using Groq.
-- Remediation recommendations with human approval workflow.
-- PostgreSQL-backed incident persistence.
-
-**Tech Stack:** Python, FastAPI, Groq, PostgreSQL, Pytest.
-
-#### 📊 [Superstore Sales Dashboard](#)
-
-Sales performance analysis and interactive dashboard visualization to identify business trends and insights.
-
-#### 📈 [Sales Market Report](#)
-
-Analysis of sales data to understand performance trends and support business reporting.
-
-#### 🛒 [Flipkart Sales Analysis](#)
-
-Exploratory analysis of e-commerce sales data to identify patterns and trends.
-
-#### 🚦 [Road Accident Analysis](#)
-
-Exploratory Data Analysis of road accident data using Python and data visualization.
-
-#### 👥 [HR Analytics](#)
-
-Workforce data analysis to explore employee trends and HR insights.
-
-#### 📉 [Crime in India Analysis](#)
-
-Data exploration and visualization of crime-related datasets.
-
+Explore my repositories for project implementations and analysis.
 
 ### 📜 Certifications & Learning
 
